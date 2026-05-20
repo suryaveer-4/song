@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeatStream Pro - Premium Audio Network</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <!-- SIDEBAR COMPONENT -->
+        <aside class="sidebar">
+            <div>
+                <h2 class="logo"><span>🎵</span> BeatStream</h2>
+                <nav class="navigation-menu">
+                    <ul>
+                        <li id="tab-home" class="nav-btn active" onclick="switchTab('home')">🏠 Home</li>
+                        <li id="tab-search" class="nav-btn" onclick="switchTab('search')">🔍 Search Tracks</li>
+                        <li id="tab-library" class="nav-btn" onclick="switchTab('library')">📚 Custom Collections</li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="sidebar-footer">
+                <p>System Status: <span class="status-dot"></span> Online</p>
+                <p class="project-tag">College Mini Project v3.5</p>
+            </div>
+        </aside>
+
+        <!-- MAIN DISPLAY CONSOLE -->
+        <main class="main-content">
+            
+            <!-- PAGE 1: HOME PAGE -->
+            <div id="page-home" class="content-page">
+                <div class="hero-banner">
+                    <div class="hero-text">
+                        <span class="badge">PREMIUM INTERFACE</span>
+                        <h1>Sonic Space</h1>
+                        <p>A minimalist streaming experience featuring premium global audio architectures and international chart-busters.</p>
+                    </div>
+                </div>
+
+                <!-- GRID SECTION 1: INTERNATIONAL TRACKS -->
+                <section class="section-container">
+                    <div class="section-header">
+                        <h2>Global Hits (Alan Walker & Justin Bieber)</h2>
+                    </div>
+                    <div class="card-grid">
+                        <!-- ALAN WALKER 1 -->
+                        <div class="music-card" onclick="playSong('faded.mp3', 'Faded', 'Alan Walker', 'https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=400')">
+                            <div class="card-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=400" alt="Cover">
+                                <button class="play-card-btn">▶</button>
+                            </div>
+                            <h4>Faded</h4>
+                            <p>Alan Walker</p>
+                        </div>
+
+                        <!-- ALAN WALKER 2 -->
+                        <div class="music-card" onclick="playSong('alone.mp3', 'Alone', 'Alan Walker', 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=400')">
+                            <div class="card-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=400" alt="Cover">
+                                <button class="play-card-btn">▶</button>
+                            </div>
+                            <h4>Alone</h4>
+                            <p>Alan Walker</p>
+                        </div>
+
+                        <!-- JUSTIN BIEBER 1 -->
+                        <div class="music-card" onclick="playSong('stay.mp3', 'Stay', 'Justin Bieber ft. Kid LAROI', 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400')">
+                            <div class="card-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400" alt="Cover">
+                                <button class="play-card-btn">▶</button>
+                            </div>
+                            <h4>Stay</h4>
+                            <p>Justin Bieber</p>
+                        </div>
+
+                        <!-- JUSTIN BIEBER 2 -->
+                        <div class="music-card" onclick="playSong('sorry.mp3', 'Sorry', 'Justin Bieber', 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400')">
+                            <div class="card-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400" alt="Cover">
+                                <button class="play-card-btn">▶</button>
+                            </div>
+                            <h4>Sorry</h4>
+                            <p>Justin Bieber</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- GRID SECTION 2: BOLLYWOOD & DESI TRACKS -->
+                <section class="section-container" style="margin-top: 40px;">
+                    <div class="section-header">
+                        <h2>Indian Waves (Arijit, Sunidhi, Honey Singh)</h2>
+                    </div>
+                    <div class="card-grid">
+                        <!-- ARIJIT SINGH -->
+                        <div class="music-card" onclick="playSong('tum_hi_ho.mp3', 'Tum Hi Ho', 'Arijit Singh', 'https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=400')">
+                            <div class="card-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=400" alt="Cover">
+                                <button class="play-card-btn">▶</button>
+                            </div>
+                            <h4>Tum Hi Ho</h4>
+                            <p>Arijit Singh</p>
+                        </div>
+
+                        <!-- SUNIDHI CHAUHAN -->
+                        <div class="music-card" onclick="playSong('kamli.mp3', 'Kamli', 'Sunidhi Chauhan', 'https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=400')">
+                            <div class="card-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=400" alt="Cover">
+                                <button class="play-card-btn">▶</button>
+                            </div>
+                            <h4>Kamli</h4>
+                            <p>Sunidhi Chauhan</p>
+                        </div>
+
+                        <!-- HONEY SINGH 1 -->
+                        <div class="music-card" onclick="playSong('blue_eyes.mp3', 'Blue Eyes', 'Yo Yo Honey Singh', 'https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?w=400')">
+                            <div class="card-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?w=400" alt="Cover">
+                                <button class="play-card-btn">▶</button>
+                            </div>
+                            <h4>Blue Eyes</h4>
+                            <p>Yo Yo Honey Singh</p>
+                        </div>
+
+                        <!-- HONEY SINGH 2 -->
+                        <div class="music-card" onclick="playSong('dope_shope.mp3', 'Dope Shope', 'Yo Yo Honey Singh', 'https://images.unsplash.com/photo-1487180142328-054b783fc471?w=400')">
+                            <div class="card-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1487180142328-054b783fc471?w=400" alt="Cover">
+                                <button class="play-card-btn">▶</button>
+                            </div>
+                            <h4>Dope Shope</h4>
+                            <p>Yo Yo Honey Singh</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- PAGE 2: SEARCH PAGE -->
+            <div id="page-search" class="content-page hidden">
+                <div class="search-wrapper">
+                    <h2>Global Index Lookup</h2>
+                    <div class="search-bar-container">
+                        <input type="text" id="search-input" placeholder="Search track titles, creators, or acoustics..." onkeyup="filterSongs()">
+                    </div>
+                </div>
+                
+                <div class="search-results-container">
+                    <div class="song-list" id="search-list-wrapper">
+                        <div class="song-row" data-title="faded alan walker" onclick="playSong('faded.mp3', 'Faded', 'Alan Walker', 'https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=300')">
+                            <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=300">
+                            <div class="song-info"><span class="title">Faded</span><span class="artist">Alan Walker</span></div>
+                        </div>
+                        <div class="song-row" data-title="alone alan walker" onclick="playSong('alone.mp3', 'Alone', 'Alan Walker', 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=300')">
+                            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=300">
+                            <div class="song-info"><span class="title">Alone</span><span class="artist">Alan Walker</span></div>
+                        </div>
+                        <div class="song-row" data-title="stay justin bieber" onclick="playSong('stay.mp3', 'Stay', 'Justin Bieber ft. Kid LAROI', 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=300')">
+                            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=300">
+                            <div class="song-info"><span class="title">Stay</span><span class="artist">Justin Bieber</span></div>
+                        </div>
+                        <div class="song-row" data-title="sorry justin bieber" onclick="playSong('sorry.mp3', 'Sorry', 'Justin Bieber', 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=300')">
+                            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=300">
+                            <div class="song-info"><span class="title">Sorry</span><span class="artist">Justin Bieber</span></div>
+                        </div>
+                        <div class="song-row" data-title="tum hi ho arijit singh" onclick="playSong('tum_hi_ho.mp3', 'Tum Hi Ho', 'Arijit Singh', 'https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=300')">
+                            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=300">
+                            <div class="song-info"><span class="title">Tum Hi Ho</span><span class="artist">Arijit Singh</span></div>
+                        </div>
+                        <div class="song-row" data-title="kamli sunidhi chauhan" onclick="playSong('kamli.mp3', 'Kamli', 'Sunidhi Chauhan', 'https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=300')">
+                            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=300">
+                            <div class="song-info"><span class="title">Kamli</span><span class="artist">Sunidhi Chauhan</span></div>
+                        </div>
+                        <div class="song-row" data-title="blue eyes honey singh" onclick="playSong('blue_eyes.mp3', 'Blue Eyes', 'Yo Yo Honey Singh', 'https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?w=300')">
+                            <img src="https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?w=300">
+                            <div class="song-info"><span class="title">Blue Eyes</span><span class="artist">Yo Yo Honey Singh</span></div>
+                        </div>
+                        <div class="song-row" data-title="dope shope honey singh" onclick="playSong('dope_shope.mp3', 'Dope Shope', 'Yo Yo Honey Singh', 'https://images.unsplash.com/photo-1487180142328-054b783fc471?w=300')">
+                            <img src="https://images.unsplash.com/photo-1487180142328-054b783fc471?w=300">
+                            <div class="song-info"><span class="title">Dope Shope</span><span class="artist">Yo Yo Honey Singh</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAGE 3: CUSTOM COLLECTIONS PAGE -->
+            <div id="page-library" class="content-page hidden">
+                <h2>Custom Collections</h2>
+                <p class="subtitle-text">Local browser states managing collection maps natively.</p>
+                
+                <div class="library-split-layout">
+                    <div class="collection-folder-card">
+                        <div class="folder-header">
+                            <span class="folder-icon">❤️</span>
+                            <span class="folder-count" id="liked-count-badge">0 Tracks</span>
+                        </div>
+                        <h3>Liked Audio</h3>
+                        <div id="liked-songs-render-list" class="mini-render-list"></div>
+                    </div>
+
+                    <div class="collection-folder-card">
+                        <div class="folder-header">
+                            <span class="folder-icon">📂</span>
+                            <span class="folder-count" id="library-count-badge">0 Tracks</span>
+                        </div>
+                        <h3>Saved Library Tracks</h3>
+                        <div id="library-songs-render-list" class="mini-render-list"></div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- MASTER CONTROL MEDIA PLAYER BOTTOM BAR -->
+        <footer class="player-bar">
+            <div class="current-track-module">
+                <img id="current-art" src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=300" alt="Cover">
+                <div class="track-meta-strings">
+                    <h4 id="current-title">Select an active node</h4>
+                    <p id="current-artist">Idle Stream state</p>
+                </div>
+                <button class="action-icon-btn" id="like-toggle-btn" onclick="executeLikeToggle()">🖤</button>
+                <button class="action-icon-btn" id="library-toggle-btn" onclick="executeLibraryToggle()">➕</button>
+            </div>
+            
+            <div class="audio-element-wrapper">
+                <audio id="main-audio-player" controls src=""></audio>
+            </div>
+
+            <div class="extra-controls-cluster">
+                <button class="superfan-btn" onclick="triggerSuperfanModal()">💎 Superfan Tip</button>
+                <button class="download-action-btn" onclick="handleDirectDownload()">📥 Download</button>
+            </div>
+        </footer>
+    </div>
+
+    <!-- MODAL POPUPS (SUPERFAN PROTOTYPE VISUAL DISPLAY SYSTEM) -->
+    <div id="superfan-modal" class="modal-overlay hidden" onclick="closeSuperfanModal()">
+        <div class="modal-card" onclick="event.stopPropagation()">
+            <span class="close-modal-x" onclick="closeSuperfanModal()">×</span>
+            <h3>Superfan Micro-Donation</h3>
+            <p class="modal-description">Direct artist validation layer architecture integration. (System update simulation active).</p>
+            <div class="tier-grid">
+                <button onclick="simulateTip('₹100')">🥉 Base Tip (₹100)</button>
+                <button onclick="simulateTip('₹500')">🥈 Premium Tip (₹500)</button>
+                <button onclick="simulateTip('₹1000')">👑 Elite Support (₹1000)</button>
+            </div>
+            <p id="simulation-status-text" style="margin-top:15px; color:#1DB954; font-size:13px; font-weight:bold;"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

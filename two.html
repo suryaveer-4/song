@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeatStream Pro - Premium Audio Network</title>
+    <link rel="stylesheet" href="two.css">
+</head>
+<body>
+
+    <div class="app-shell">
+        
+        <!-- MODERN NAVIGATION SIDEBAR -->
+        <aside class="app-sidebar">
+            <div class="sidebar-top">
+                <h2 class="app-logo">🎵 BeatStream</h2>
+                
+                <!-- MOOD INTELLIGENCE BOT CONTAINER -->
+                <div class="mood-ai-box">
+                    <div class="bot-status-header">
+                        <span class="active-pulse"></span>
+                        <h4>Mood Companion</h4>
+                    </div>
+                    <div class="bot-chat-log" id="chat-display">
+                        <p class="bot-text">What vibe are we looking for today? (Type: "sad", "party", "relax")</p>
+                    </div>
+                    <div class="bot-control-row">
+                        <input type="text" id="bot-user-input" placeholder="Tell me your mood..." onkeydown="if(event.key === 'Enter') processMoodRequest()">
+                        <button onclick="processMoodRequest()">➔</button>
+                    </div>
+                </div>
+
+                <nav class="navigation-links">
+                    <ul>
+                        <li id="tab-home" class="nav-node active" onclick="switchTab('home')">🏠 Home Dashboard</li>
+                        <li id="tab-search" class="nav-node" onclick="switchTab('search')">🔍 Advanced Search</li>
+                        <li id="tab-library" class="nav-node" onclick="switchTab('library')">📚 Your Library Logs</li>
+                    </ul>
+                </nav>
+            </div>
+            
+            <div class="sidebar-bottom">
+                <p>System Layer: Secured</p>
+                <p class="version-tag">Build v4.5 (Final)</p>
+            </div>
+        </aside>
+
+        <!-- MAIN APPLICATION MAIN WINDOW -->
+        <main class="app-main-window">
+            
+            <!-- PAGE 1: HOME DASHBOARD -->
+            <div id="page-home" class="content-page">
+                
+                <!-- PREMIUM STATS HEADER BAR -->
+                <div class="dashboard-stats-header">
+                    <div class="stat-bubble">
+                        <span class="stat-title">SYSTEM STATUS</span>
+                        <span class="stat-value" style="color: #1db954;">LIVE STREAMING</span>
+                    </div>
+                    <div class="stat-bubble">
+                        <span class="stat-title">TOTAL TRACKS PLAYED TODAY</span>
+                        <span class="stat-value" id="global-play-counter">14,204</span>
+                    </div>
+                    <div class="stat-bubble">
+                        <span class="stat-title">NETWORK AUDIO LATENCY</span>
+                        <span class="stat-value">0.00 ms (LOCAL)</span>
+                    </div>
+                </div>
+
+                <!-- TODAY'S TOP HITS ROW (MASSIVE DISPLAY HERO ROW) -->
+                <section class="shelf-container">
+                    <h2 class="shelf-heading">Today's Top Hits</h2>
+                    <div class="massive-hits-row">
+                        <!-- HERO FADED (LOCAL PATH INSTALLED) -->
+                        <div class="hit-hero-card" onclick="playSong('C:/Users/HP/Downloads/heroes-songs_alan-walker-faded.mp3', 'Faded', 'Alan Walker', 'https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=600')">
+                            <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=600" alt="Cover">
+                            <div class="hit-card-info">
+                                <span class="hit-tag">#1 GLOBAL</span>
+                                <h3>Faded</h3>
+                                <p>Alan Walker</p>
+                            </div>
+                        </div>
+                        <!-- HERO TUM HI HO (LOCAL PATH INSTALLED) -->
+                        <div class="hit-hero-card" onclick="playSong('C:/Users/HP/Downloads/Tum_Hi_Ho.mp3', 'Tum Hi Ho', 'Arijit Singh', 'https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600')">
+                            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600" alt="Cover">
+                            <div class="hit-card-info">
+                                <span class="hit-tag">#2 GLOBAL</span>
+                                <h3>Tum Hi Ho</h3>
+                                <p>Arijit Singh</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECTION: DESI TRADITIONS & LEGENDS (ALL LOCAL PATHS LINKED SUCCESSFULLY) -->
+                <section class="shelf-container" style="margin-top: 50px;">
+                    <h2 class="shelf-heading">Desi Traditions & Legends</h2>
+                    <div class="premium-card-grid">
+                        <!-- KING (LOCAL PATH INSTALLED) -->
+                        <div class="premium-music-card" onclick="playSong('C:/Users/HP/Downloads/Maan Meri Jaan Champagne Talk 320 Kbps.mp3', 'Maan Meri Jaan', 'King', 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=400')">
+                            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=400">
+                            <h4>Maan Meri Jaan</h4>
+                            <p>King</p>
+                        </div>
+                        <!-- YO YO HONEY SINGH (LOCAL PATH INSTALLED) -->
+                        <div class="premium-music-card" onclick="playSong('C:/Users/HP/Downloads/Blue Eyes Yo Yo Honey Singh 320 Kbps.mp3', 'Blue Eyes', 'Yo Yo Honey Singh', 'https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?w=400')">
+                            <img src="https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?w=400">
+                            <h4>Blue Eyes</h4>
+                            <p>Yo Yo Honey Singh</p>
+                        </div>
+                        <!-- SHAAN (LOCAL PATH INSTALLED) -->
+                        <div class="premium-music-card" onclick="playSong('C:/Users/HP/Downloads/Tanha-Dil-Tanha-Safar---Shaan(pagolworld.co.in).mp3', 'Tanha Dil', 'Shaan', 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400')">
+                            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400">
+                            <h4>Tanha Dil</h4>
+                            <p>Shaan</p>
+                        </div>
+                        <!-- SEEMA MISHRA (RAJASTHANI STREAM NODE) -->
+                        <div class="premium-music-card" onclick="playSong('https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3', 'Choti Khatu', 'Seema Mishra', 'https://images.unsplash.com/photo-1605649487212-47bdab064df7?w=400')">
+                            <img src="https://images.unsplash.com/photo-1605649487212-47bdab064df7?w=400">
+                            <h4>Choti Khatu</h4>
+                            <p>Seema Mishra</p>
+                        </div>
+                        <!-- KISHORE KUMAR 1 (LOCAL PATH INSTALLED) -->
+                        <div class="premium-music-card" onclick="playSong('C:/Users/HP/Downloads/Roop Tera Mastana Aradhana 320 Kbps.mp3', 'Roop Tera Mastana', 'Kishore Kumar', 'https://images.unsplash.com/photo-1506157786151-b8491531f063?w=400')">
+                            <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=400">
+                            <h4>Roop Tera Mastana</h4>
+                            <p>Kishore Kumar</p>
+                        </div>
+                        <!-- KISHORE KUMAR 2 (LOCAL PATH INSTALLED) -->
+                        <div class="premium-music-card" onclick="playSong('C:/Users/HP/Downloads/Zindagi Ek Safar (PenduJatt.Com.Se).mp3', 'Zindagi Ek Safar', 'Kishore Kumar', 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400')">
+                            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400">
+                            <h4>Zindagi Ek Safar</h4>
+                            <p>Kishore Kumar</p>
+                        </div>
+                        <!-- KISHORE KUMAR 3 (LOCAL PATH INSTALLED) -->
+                        <div class="premium-music-card" onclick="playSong('C:/Users/HP/Downloads/Mere Mehboob Qayamat Hogi(KoshalWorld.Com).mp3', 'Mere Mehboob Qayamat', 'Kishore Kumar', 'https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=400')">
+                            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=400">
+                            <h4>Mere Mehboob Qayamat</h4>
+                            <p>Kishore Kumar</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECTION: GLOBAL ARCHITECTURE CHANNELS -->
+                <section class="shelf-container" style="margin-top: 50px;">
+                    <h2 class="shelf-heading">Curated Audio Matrix</h2>
+                    <div class="premium-card-grid">
+                        <div class="premium-music-card" onclick="playSong('C:/Users/HP/Downloads/heroes-songs_alan-walker-faded.mp3', 'Faded', 'Alan Walker', 'https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=400')">
+                            <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=400">
+                            <h4>Faded</h4>
+                            <p>Alan Walker</p>
+                        </div>
+                        <div class="premium-music-card" onclick="playSong('C:/Users/HP/Downloads/Tum_Hi_Ho.mp3', 'Tum Hi Ho', 'Arijit Singh', 'https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=400')">
+                            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=400">
+                            <h4>Tum Hi Ho</h4>
+                            <p>Arijit Singh</p>
+                        </div>
+                        <div class="premium-music-card" onclick="playSong('https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3', 'Stay', 'Justin Bieber', 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400')">
+                            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400">
+                            <h4>Stay</h4>
+                            <p>Justin Bieber</p>
+                        </div>
+                        <div class="premium-music-card" onclick="playSong('https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3', 'Midnight Coffee', 'Ananya (Lo-Fi)', 'https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=400')">
+                            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=400">
+                            <h4>Midnight Coffee</h4>
+                            <p>Ananya</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- PAGE 2: ADVANCED SEARCH -->
+            <div id="page-search" class="content-page hidden">
+                <h2 class="page-title">Search Audio Index</h2>
+                <div class="search-input-wrapper">
+                    <input type="text" id="search-input" placeholder="Search song titles, creators, or acoustics..." onkeyup="filterSongs()">
+                </div>
+                <div class="search-results-rows" id="search-list-wrapper">
+                    <div class="search-row-item" data-title="faded alan walker" onclick="playSong('C:/Users/HP/Downloads/heroes-songs_alan-walker-faded.mp3', 'Faded', 'Alan Walker', 'https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=300')">
+                        <div class="search-row-meta"><strong>Faded</strong> — Alan Walker</div>
+                    </div>
+                    <div class="search-row-item" data-title="tum hi ho arijit singh" onclick="playSong('C:/Users/HP/Downloads/Tum_Hi_Ho.mp3', 'Tum Hi Ho', 'Arijit Singh', 'https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=300')">
+                        <div class="search-row-meta"><strong>Tum Hi Ho</strong> — Arijit Singh</div>
+                    </div>
+                    <div class="search-row-item" data-title="maan meri jaan king" onclick="playSong('C:/Users/HP/Downloads/Maan Meri Jaan Champagne Talk 320 Kbps.mp3', 'Maan Meri Jaan', 'King', 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=300')">
+                        <div class="search-row-meta"><strong>Maan Meri Jaan</strong> — King</div>
+                    </div>
+                    <div class="search-row-item" data-title="blue eyes honey singh" onclick="playSong('C:/Users/HP/Downloads/Blue Eyes Yo Yo Honey Singh 320 Kbps.mp3', 'Blue Eyes', 'Yo Yo Honey Singh', 'https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?w=300')">
+                        <div class="search-row-meta"><strong>Blue Eyes</strong> — Yo Yo Honey Singh</div>
+                    </div>
+                    <div class="search-row-item" data-title="tanha dil shaan" onclick="playSong('C:/Users/HP/Downloads/Tanha-Dil-Tanha-Safar---Shaan(pagolworld.co.in).mp3', 'Tanha Dil', 'Shaan', 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=300')">
+                        <div class="search-row-meta"><strong>Tanha Dil</strong> — Shaan</div>
+                    </div>
+                    <div class="search-row-item" data-title="roop tera mastana kishore kumar" onclick="playSong('C:/Users/HP/Downloads/Roop Tera Mastana Aradhana 320 Kbps.mp3', 'Roop Tera Mastana', 'Kishore Kumar', 'https://images.unsplash.com/photo-1506157786151-b8491531f063?w=300')">
+                        <div class="search-row-meta"><strong>Roop Tera Mastana</strong> — Kishore Kumar</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAGE 3: YOUR LIBRARY LOGS -->
+            <div id="page-library" class="content-page hidden">
+                <h2 class="page-title">Your Custom Collections</h2>
+                <div class="library-panels-layout">
+                    <div class="library-panel-box">
+                        <h3>❤️ LIKED TRACKS (<span id="liked-count-badge">0</span>)</h3>
+                        <div id="liked-songs-render-list" class="collection-list-group"></div>
+                    </div>
+                    <div class="library-panel-box">
+                        <h3>📂 PLAYLIST DIRECTORY (<span id="library-count-badge">0</span>)</h3>
+                        <div id="library-songs-render-list" class="collection-list-group"></div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- PERSISTENT RECEPTOR CONTROL BAR FOOTER (PLAYER) -->
+        <footer class="persistent-player-footer">
+            <div class="player-track-identity">
+                <img id="current-art" src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=300">
+                <div class="player-strings">
+                    <h4 id="current-title">Select an Audio Card</h4>
+                    <p id="current-artist">Network Stream Idle</p>
+                </div>
+                <button class="player-heart-btn" id="like-toggle-btn" onclick="executeLikeToggle()">🖤</button>
+                <button class="player-heart-btn" id="library-toggle-btn" onclick="executeLibraryToggle()">➕</button>
+            </div>
+            
+            <div class="player-media-controls">
+                <audio id="main-audio-player" controls src=""></audio>
+            </div>
+
+            <div class="player-actions-cluster">
+                <button class="footer-action-pill" onclick="handleDirectDownload()">📥 Local Download</button>
+            </div>
+        </footer>
+    </div>
+
+    <script src="two.js"></script>
+</body>
+</html>
